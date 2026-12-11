@@ -26,16 +26,16 @@ const CASES = {
     titulo: "Suíte de Gestão Operacional do Restaurante Casa de Madeira",
     curto: "Suíte de Gestão do Restaurante Casa de Madeira",
     tipo: "Sistema de gestão",
-    desafio: "Um restaurante em operação acompanha muita coisa ao mesmo tempo: o que há no estoque, de quem comprar, o que está perto de vencer e o que já foi limpo. Com cada controle em um lugar, fica difícil enxergar o problema antes que ele vire desperdício.",
-    solucao: "Desenvolvemos em equipe um conjunto de sistemas web para a rotina real da casa: controle de estoque, gestão de fornecedores, controle de validade dos produtos e checklist digital de limpeza. Cada parte da operação ganhou seu próprio registro, fácil de consultar.",
+    desafio: "Um restaurante em operação precisa acompanhar o saldo de cada ingrediente na cozinha, identificar itens abaixo do estoque mínimo antes de faltar e registrar entradas e saídas diárias sem depender de anotações dispersas.",
+    solucao: "Desenvolvemos um sistema web de controle de estoque para o Restaurante Casa de Madeira com indicadores em tempo real (itens cadastrados, estoque em dia, alertas de reposição e movimentações do dia), filtros por categoria e situação, e botões de ajuste rápido diretamente na tabela.",
     tech: ["Web Full-Stack", "Banco de Dados Relacional"]
   },
   aurora: {
     titulo: "Aurora Celebrações",
     curto: "Aurora Celebrações",
     tipo: "Site ou plataforma web",
-    desafio: "Em casamentos e eventos, a lista de convidados muda até a última hora. Confirmar presença um a um e conferir nomes na porta consome o tempo de quem deveria estar cuidando da festa.",
-    solucao: "Criamos uma plataforma responsiva em que cada evento tem links compartilháveis de confirmação de presença. A equipe acompanha as respostas no painel administrativo, com acesso por login, e controla a entrada pelo check-in dos ingressos.",
+    desafio: "Uma agência de assessoria, cerimonial e decoração de casamentos precisa apresentar seus serviços com elegância, facilitar o contato rápido com noivos e organizar a busca de fornecedores por categoria e cidade.",
+    solucao: "Criamos o site institucional e plataforma web da Aurora Celebrações com vitrine de serviços, portfólio, blog, canais diretos de atendimento via WhatsApp e solicitação de orçamento, além de um buscador interativo que filtra fornecedores por serviço e cidade.",
     tech: ["HTML5", "CSS3", "Bootstrap", "JavaScript", "Node.js"]
   },
   saude: {
@@ -50,8 +50,8 @@ const CASES = {
     titulo: "Agenda CamadaZer0",
     curto: "Agenda CamadaZer0",
     tipo: "Sistema de gestão",
-    desafio: "Quem produz sob encomenda precisa saber em que etapa está cada pedido e quanto ele custa de verdade. Sem contar material, horas de máquina e insumos extras, o preço vira palpite.",
-    solucao: "Reunimos produção e finanças em um quadro Kanban. A calculadora soma matéria-prima, desgaste do equipamento por hora e insumos extras, e cada pedido mostra se o sinal e o pagamento já entraram.",
+    desafio: "Quem produz sob encomenda na impressão 3D precisa acompanhar cada etapa do pedido e saber quanto cada peça gasta de filamento e gera de lucro real, sem perder o controle de sinais pagos e valores a receber.",
+    solucao: "Criamos um sistema web de gestão de vendas e produção em quadro Kanban (Novos pedidos, Acabamento e pintura, Aguardando retirada/entrega e Concluídos) com cálculo automático do custo de filamento por gramatura, lucro líquido por pedido, controle de sinais (50%), saldo a receber, Caixa de Entrada, Planejador e cadastro de filamentos.",
     tech: ["JavaScript", "HTML5", "CSS3", "LocalStorage/API"]
   },
   vet: {
