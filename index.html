@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NL Works</title>
+  <meta name="description" content="A NL Works cria sistemas web sob medida para comércios, restaurantes e empresas. Você fala direto com quem desenvolve e recebe nota fiscal.">
+  <meta name="theme-color" content="#0B0813">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="NL Works">
+  <meta property="og:title" content="NL Works">
+  <meta property="og:description" content="A NL Works cria sistemas web sob medida para comércios, restaurantes e empresas. Você fala direto com quem desenvolve e recebe nota fiscal.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <script>
+      (function (d) {
+      d.classList.add("js");
+      try { if (sessionStorage.getItem("nl-transicao")) d.classList.add("is-arriving"); } catch (e) {}
+      setTimeout(function () { if (!window.NL_READY) d.classList.remove("js", "is-arriving"); }, 4000);
+    })(document.documentElement);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="wrap nav__in">
+      <a class="brand" href="index.html" aria-label="NL Works, página inicial"><img src="img/logo.svg" width="1436" height="1043" alt="">NL Works</a>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="sobre.html">A dupla</a>
+        <a href="contato.html">Contato</a>
+        <a class="btn btn--main btn--sm" href="contato.html">Pedir orçamento</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="drawer" id="menu" aria-label="Menu">
+    <ul>
+      <li><a href="index.html" aria-current="page">Início</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="sobre.html">A dupla</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <a class="btn btn--main" href="contato.html">Pedir orçamento</a>
+  </nav>
+
+  <main id="conteudo">
+    <section class="hero has-orb" data-intro>
+      <div class="orb orb--hero" aria-hidden="true"></div>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <h1 data-reveal>Seu negócio já <span class="grad-text">não cabe</span> no caderno.</h1>
+          <p class="lead" data-reveal>Criamos o sistema sob medida que põe estoque, pedidos, eventos e finanças em ordem. Você fala direto com os dois desenvolvedores que fazem o trabalho.</p>
+          <div class="btn-row" data-reveal>
+            <a class="btn btn--main" href="contato.html">Pedir orçamento</a>
+            <a class="btn btn--ghost" href="projetos.html">Ver projetos</a>
+          </div>
+        </div>
+        <div class="hero__visual" data-reveal>
+          <div class="compare">
+            <div class="compare__layer sys" aria-hidden="true">
+                <div class="cmp-top"><b>Estoque de hoje</b><span class="pill pill--warn">3 avisos</span></div>
+                <div class="cmp-row"><span>Filé mignon</span><span>4 kg</span><span class="pill pill--warn">Vence quinta</span></div>
+                <div class="cmp-row"><span>Queijo coalho</span><span>1 kg</span><span class="pill pill--bad">Comprar hoje</span></div>
+                <div class="cmp-row"><span>Refrigerante lata</span><span>96 un.</span><span class="pill pill--ok">Em dia</span></div>
+                <div class="cmp-row"><span>Arroz agulhinha</span><span>15 kg</span><span class="pill pill--ok">Em dia</span></div>
+                <div class="cmp-row"><span>Óleo de soja</span><span>2 L</span><span class="pill pill--bad">Comprar hoje</span></div>
+                <div class="cmp-end"><span>Lista de compras<small>2 itens abaixo do mínimo</small></span><span class="fake-btn">Gerar pedido</span></div>
+            </div>
+            <div class="compare__layer paper" aria-hidden="true">
+                <div class="cmp-top"><span>Estoque 3ª feira</span><span class="tilt">(conferir!!)</span></div>
+                <div class="cmp-row"><span>filé</span><span>4kg</span><span><span class="red">usar até 5ª!</span></span></div>
+                <div class="cmp-row"><span>queijo</span><span><s>3</s> 1kg</span><span><span class="tilt">ligar Jorge?</span></span></div>
+                <div class="cmp-row"><span>refri lata</span><span><s>120</s> 96</span><span>ok</span></div>
+                <div class="cmp-row"><span>arroz</span><span>3 sacos</span><span><s>comprar</s> ok</span></div>
+                <div class="cmp-row"><span>óleo</span><span>acabando</span><span><span class="red tilt">URGENTE</span></span></div>
+                <div class="cmp-end"><span class="tilt">cadê o nº do Jorge??</span><span>ver c/ a Bia</span></div>
+                <i class="paper__stain"></i>
+            </div>
+            <input type="range" min="0" max="100" value="39" aria-label="Comparar o controle no caderno com o controle no sistema">
+            <div class="compare__bar" aria-hidden="true"><span class="compare__knob"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></span></div>
+          </div>
+          <p class="hero__hint">Arraste para trocar o caderno pelo sistema.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="head">
+          <h2 data-reveal>Feito para a sua rotina, com a segurança que ela pede</h2>
+        </div>
+        <div class="bento">
+          <article class="card bento__item bento__item--tall" data-reveal>
+            <div>
+              <h3>Sistemas sob medida</h3>
+              <p>Partimos do jeito que você já trabalha. O sistema tem as partes de que o seu negócio precisa e pode receber outras conforme ele cresce.</p>
+            </div>
+            <div class="blocks" aria-hidden="true"><span>Seu sistema</span><span>Estoque</span><span>Pedidos</span><span>Equipe</span><span>Finanças</span><span>Espaço para o que vier depois</span></div>
+          </article>
+          <article class="card bento__item" data-reveal>
+            <div>
+              <h3>Segurança e LGPD</h3>
+              <p>Cada pessoa acessa só o que precisa, e dados pessoais ficam protegidos desde o projeto.</p>
+            </div>
+            <dl class="mask-demo" aria-hidden="true">
+              <div><dt>CPF</dt><dd>•••.482.•••-••</dd></div>
+              <div><dt>E-mail</dt><dd>he•••••@•••••.com</dd></div>
+            </dl>
+          </article>
+          <article class="card bento__item" data-reveal>
+            <div>
+              <h3>Entrega ágil em dupla</h3>
+              <p>Duas frentes avançam ao mesmo tempo, e um revisa o código do outro antes de ir ao ar.</p>
+            </div>
+            <div class="merge" aria-hidden="true">
+              <svg viewBox="0 0 420 104" fill="none">
+                <path data-draw d="M8 52h52c34 0 34-34 68-34h120c34 0 34 34 68 34h96" stroke="#9A5BF8" stroke-width="3"/>
+                <path data-draw d="M8 52h52c34 0 34 34 68 34h120c34 0 34-34 68-34h96" stroke="#E86CF6" stroke-width="3"/>
+                <g fill="#151024" stroke-width="3"><circle cx="150" cy="18" r="6" stroke="#9A5BF8"/><circle cx="222" cy="18" r="6" stroke="#9A5BF8"/><circle cx="186" cy="86" r="6" stroke="#E86CF6"/></g>
+                <circle cx="318" cy="52" r="8" fill="#FAF8FF"/><circle cx="412" cy="52" r="8" fill="#4ADE9C"/>
+                <text x="318" y="30" text-anchor="middle">Revisão</text><text x="418" y="30" text-anchor="end">No ar</text>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush">
+      <div class="wrap">
+        <div class="head head--split">
+          <h2 data-reveal>Sistemas que já saíram do papel</h2>
+          <a class="text-link" href="projetos.html" data-reveal>Ver todos os projetos</a>
+        </div>
+        <div class="projects">
+        <article class="card project" data-span="12" data-cat="gestao" data-reveal>
+          <div class="mock m-casa" role="img" aria-label="Interface ilustrativa: validade de produtos e checklist de limpeza">
+            <div class="ui">
+              <div class="tabs"><span>Estoque</span><span class="on">Validade</span><span>Fornecedores</span><span>Limpeza</span></div>
+              <div class="ln"><span>Creme de leite</span><span class="pill pill--bad">Vence hoje</span></div>
+              <div class="ln"><span>Linguiça</span><span class="pill pill--warn">Vence em 2 dias</span></div>
+              <div class="ln"><span>Queijo coalho</span><span class="pill pill--warn">Vence em 3 dias</span></div>
+              <div class="ln"><span>Arroz agulhinha</span><span class="pill pill--ok">No prazo</span></div>
+              <div class="ln"><span>Feijão carioca</span><span class="pill pill--ok">No prazo</span></div>
+            </div>
+            <div class="ui">
+              <div class="bar"><b>Limpeza da cozinha</b><span class="dim">3 de 4</span></div>
+              <div class="ln"><span class="chk done">Bancadas</span></div>
+              <div class="ln"><span class="chk done">Coifa e fogão</span></div>
+              <div class="ln"><span class="chk done">Câmara fria</span></div>
+              <div class="ln"><span class="chk">Piso do salão</span></div>
+            </div>
+          </div>
+          <div class="project__body">
+            <h3>Gestão Operacional do Restaurante Casa de Madeira</h3>
+            <p>Estoque, fornecedores, validade e limpeza de um restaurante real, cada um com seu sistema. A equipe sabe o que comprar, o que usar primeiro e o que falta limpar.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Web Full-Stack</li><li>Banco de Dados Relacional</li></ul>
+            <button class="project__open text-link" type="button" data-case="casa" aria-label="Ver detalhes: Suíte de Gestão Operacional do Restaurante Casa de Madeira">Ver detalhes</button>
+          </div>
+        </article>
+        <article class="card project" data-span="6" data-cat="web" data-reveal>
+          <div class="mock m-aurora" role="img" aria-label="Interface ilustrativa: convite com confirmação de presença e check-in de ingressos">
+            <div class="ui">
+              <span class="dim">Você vai à festa de</span>
+              <span class="names">Marina<br>e Téo?</span>
+              <span class="dim">Sábado, 16h</span>
+              <span class="fake-btn">Sim, eu vou</span>
+              <span class="no">Não poderei ir</span>
+            </div>
+            <div class="ui">
+              <b>Ingresso de Clara Dias</b>
+              <svg class="qr" viewBox="0 0 21 21" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM11 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM14 1h1v1h-1zM20 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM12 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM14 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM14 5h1v1h-1zM20 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM9 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM4 8h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM0 9h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM12 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM0 12h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM20 12h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM18 13h1v1h-1zM20 13h1v1h-1zM0 14h1v1h-1zM1 14h1v1h-1zM2 14h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM0 15h1v1h-1zM6 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM0 16h1v1h-1zM2 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM0 17h1v1h-1zM2 17h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM6 17h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM19 17h1v1h-1zM0 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM18 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM17 19h1v1h-1zM20 19h1v1h-1zM0 20h1v1h-1zM1 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM20 20h1v1h-1z"/></svg>
+              <span class="dim">84 de 120 convidados entraram</span>
+              <div class="meter"><i></i></div>
+            </div>
+          </div>
+          <div class="project__body">
+            <h3>Aurora Celebrações</h3>
+            <p>Convidados confirmam presença por um link e entram com check-in de ingresso. A agência acompanha cada casamento ou evento em um painel só.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>JavaScript</li><li>Node.js</li></ul>
+            <button class="project__open text-link" type="button" data-case="aurora" aria-label="Ver detalhes: Aurora Celebrações">Ver detalhes</button>
+          </div>
+        </article>
+        <article class="card project" data-span="6" data-cat="gestao" data-reveal>
+          <div class="mock m-camada" role="img" aria-label="Interface ilustrativa: quadro de produção e calculadora de custos">
+            <div class="cols">
+              <div><b>A produzir</b><div class="job">Suporte de parede<br><span class="pill pill--warn">Aguarda sinal</span></div><div class="job">Placa de mesa<br><span class="pill pill--info">Sinal pago</span></div></div>
+              <div><b>Produzindo</b><div class="job">Vaso geométrico<br><span class="pill pill--info">Sinal pago</span></div></div>
+              <div><b>Pronto</b><div class="job">Chaveiros, 20 un.<br><span class="pill pill--ok">Pago</span></div></div>
+            </div>
+            <div class="ui">
+              <div class="bar"><b>Custo do vaso</b></div>
+              <div class="ln"><span class="dim">Material, 120 g</span><span>R$ 14,40</span></div>
+              <div class="ln"><span class="dim">Máquina, 5 h</span><span>R$ 9,00</span></div>
+              <div class="ln"><span class="dim">Insumos extras</span><span>R$ 6,60</span></div>
+              <div class="ln total"><b>Total</b><b>R$ 30,00</b></div>
+            </div>
+          </div>
+          <div class="project__body">
+            <h3>Agenda CamadaZer0</h3>
+            <p>Pedidos em quadro Kanban e o custo real de cada peça: material, horas de máquina e insumos. Sinais e pagamentos ficam à vista.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>LocalStorage/API</li></ul>
+            <button class="project__open text-link" type="button" data-case="camada" aria-label="Ver detalhes: Agenda CamadaZer0">Ver detalhes</button>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush">
+      <div class="wrap">
+        <div class="head">
+          <h2 data-reveal>Da ideia ao sistema no ar</h2>
+          <p class="lead" data-reveal>São quatro etapas. Em cada uma você recebe algo concreto para avaliar antes da próxima.</p>
+        </div>
+        <ol class="steps">
+          <li class="steps__line" role="presentation" aria-hidden="true"><i></i></li>
+          <li class="step" data-reveal><h3>Diagnóstico</h3><p>Conversamos sobre a sua rotina, o que dá errado hoje e o que o sistema precisa resolver primeiro.</p><p class="gets"><span>Você recebe</span>Proposta com escopo e valor</p></li>
+          <li class="step" data-reveal><h3>Protótipo</h3><p>Desenhamos as telas antes de programar. Mudar uma ideia aqui é simples e evita retrabalho.</p><p class="gets"><span>Você recebe</span>Telas para ver e comentar</p></li>
+          <li class="step" data-reveal><h3>Desenvolvimento</h3><p>Construímos em partes, com revisão de código em dupla. Você acompanha a evolução.</p><p class="gets"><span>Você recebe</span>Versões para testar</p></li>
+          <li class="step" data-reveal><h3>Entrega e suporte</h3><p>Colocamos no ar, mostramos como usar e seguimos por perto para ajustes.</p><p class="gets"><span>Você recebe</span>Sistema funcionando</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--flush">
+      <div class="wrap">
+        <div class="cta" data-reveal>
+          <h2>O que hoje dá mais trabalho no seu negócio?</h2>
+          <p>Conte em poucas linhas. A gente responde com o que dá para resolver e por onde começar.</p>
+          <div class="btn-row"><a class="btn btn--main" href="contato.html">Contar minha ideia</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <div>
+        <a class="brand" href="index.html" aria-label="NL Works, página inicial"><img src="img/logo.svg" width="1436" height="1043" alt="">NL Works</a>
+        <p>Software sob medida feito em dupla. Mogi das Cruzes, SP, com atendimento remoto para todo o Brasil.</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="sobre.html">A dupla</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="contato.html" data-wa aria-label="Conversar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.4a8.5 8.5 0 1 1 15.4-4.6Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" stroke-width="2.6"/></svg><span>Conversar no WhatsApp</span></a>
+
+  <div class="curtain" aria-hidden="true">
+    <div class="curtain__a"></div>
+    <div class="curtain__b"><div class="curtain__label"><img src="img/logo.svg" width="1436" height="1043" alt=""><span class="curtain__name">NL Works</span></div></div>
+  </div>
+</body>
+</html>

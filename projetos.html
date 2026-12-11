@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projetos | NL Works</title>
+  <meta name="description" content="Conheça os sistemas da NL Works: gestão de restaurante, eventos, saúde, produção, exames veterinários e controle de acesso.">
+  <meta name="theme-color" content="#0B0813">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="NL Works">
+  <meta property="og:title" content="Projetos | NL Works">
+  <meta property="og:description" content="Conheça os sistemas da NL Works: gestão de restaurante, eventos, saúde, produção, exames veterinários e controle de acesso.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <script>
+    // Evita que o conteúdo pisque antes das animações e mantém a cortina fechada ao chegar de outra página
+    (function (d) {
+      d.classList.add("js");
+      try { if (sessionStorage.getItem("nl-transicao")) d.classList.add("is-arriving"); } catch (e) {}
+      setTimeout(function () { if (!window.NL_READY) d.classList.remove("js", "is-arriving"); }, 4000);
+    })(document.documentElement);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="wrap nav__in">
+      <a class="brand" href="index.html" aria-label="NL Works, página inicial"><img src="img/logo.svg" width="1436" height="1043" alt="">NL Works</a>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="index.html">Início</a>
+        <a href="projetos.html" aria-current="page">Projetos</a>
+        <a href="sobre.html">A dupla</a>
+        <a href="contato.html">Contato</a>
+        <a class="btn btn--main btn--sm" href="contato.html">Pedir orçamento</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="drawer" id="menu" aria-label="Menu">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+      <li><a href="sobre.html">A dupla</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <a class="btn btn--main" href="contato.html">Pedir orçamento</a>
+  </nav>
+
+  <main id="conteudo">
+    <section class="page-top has-orb" data-intro>
+      <div class="orb orb--hero" aria-hidden="true"></div>
+      <div class="wrap">
+        <h1 data-reveal>Seis problemas reais, seis sistemas</h1>
+        <p class="lead" data-reveal>Abra um projeto para ver o desafio, o que construímos e com quais tecnologias.</p>
+      </div>
+    </section>
+
+    <section class="section section--flush" aria-label="Portfólio">
+      <div class="wrap">
+        <div class="filters" role="group" aria-label="Filtrar projetos por categoria">
+          <button type="button" data-filter="todos" aria-pressed="true">Todos <small></small></button>
+          <button type="button" data-filter="gestao" aria-pressed="false">Gestão &amp; ERP <small></small></button>
+          <button type="button" data-filter="web" aria-pressed="false">Plataformas Web <small></small></button>
+          <button type="button" data-filter="seguranca" aria-pressed="false">Segurança &amp; Backend <small></small></button>
+        </div>
+        <p class="sr-only" id="filter-status" role="status"></p>
+        <div class="projects" data-filter-grid>
+        <article class="card project" data-span="7" data-cat="gestao" data-reveal>
+          <div class="mock mock--photo m-casa">
+            <img src="img/projeto-casa-de-madeira.jpg" alt="Tela do sistema de estoque de ingredientes do restaurante Casa de Madeira" loading="lazy" decoding="async">
+          </div>
+          <div class="project__body">
+            <h2 class="project__title">Suíte de Gestão Operacional do Restaurante Casa de Madeira</h2>
+            <p>Estoque, fornecedores, validade e limpeza de um restaurante real, cada um com seu sistema. A equipe sabe o que comprar, o que usar primeiro e o que falta limpar.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Web Full-Stack</li><li>Banco de Dados Relacional</li></ul>
+            <button class="project__open text-link" type="button" data-case="casa" aria-label="Ver detalhes: Suíte de Gestão Operacional do Restaurante Casa de Madeira">Ver detalhes</button>
+          </div>
+        </article>
+        <article class="card project" data-span="5" data-cat="web" data-reveal>
+          <div class="mock mock--photo m-aurora">
+            <img src="img/projeto-aurora.jpg" alt="Página inicial do site da Aurora Celebrações" loading="lazy" decoding="async">
+          </div>
+          <div class="project__body">
+            <h2 class="project__title">Aurora Celebrações</h2>
+            <p>Convidados confirmam presença por um link e entram com check-in de ingresso. A agência acompanha cada casamento ou evento em um painel só.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>JavaScript</li><li>Node.js</li></ul>
+            <button class="project__open text-link" type="button" data-case="aurora" aria-label="Ver detalhes: Aurora Celebrações">Ver detalhes</button>
+          </div>
+        </article>
+        <article class="card project" data-span="5" data-cat="web seguranca" data-reveal>
+          <div class="mock m-saude" role="img" aria-label="Interface ilustrativa: painel de usuários com dados pessoais mascarados por perfil de acesso">
+            <div class="ui">
+              <div class="bar"><b>Participantes</b><div class="roles"><span>Admin</span><span class="on">Educador</span><span>Aluno</span></div></div>
+              <div class="ln"><span>Helena R.</span><span class="mono">•••.482.•••-••</span><span class="pill pill--ok">Concluiu</span></div>
+              <div class="ln"><span>Otávio M.</span><span class="mono">•••.117.•••-••</span><span class="pill pill--info">Em curso</span></div>
+              <div class="ln"><span>Lívia S.</span><span class="mono">•••.905.•••-••</span><span class="pill pill--info">Em curso</span></div>
+              <div class="ln"><span>Caio F.</span><span class="mono">•••.336.•••-••</span><span class="pill pill--ok">Concluiu</span></div>
+              <div class="ln" style="display:block;white-space:normal"><span class="dim">Seu perfil não exibe documentos completos.</span></div>
+            </div>
+          </div>
+          <div class="project__body">
+            <h2 class="project__title">ConectaSaúde</h2>
+            <p>Plataforma educacional em que cada perfil vê apenas o que precisa. Dados sensíveis ficam mascarados, em conformidade com a LGPD.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Node.js</li><li>Express</li><li>PostgreSQL</li></ul>
+            <button class="project__open text-link" type="button" data-case="saude" aria-label="Ver detalhes: ConectaSaúde">Ver detalhes</button>
+          </div>
+        </article>
+        <article class="card project" data-span="7" data-cat="gestao" data-reveal>
+          <div class="mock m-camada" role="img" aria-label="Interface ilustrativa: quadro de produção e calculadora de custos">
+            <div class="cols">
+              <div><b>A produzir</b><div class="job">Suporte de parede<br><span class="pill pill--warn">Aguarda sinal</span></div><div class="job">Placa de mesa<br><span class="pill pill--info">Sinal pago</span></div></div>
+              <div><b>Produzindo</b><div class="job">Vaso geométrico<br><span class="pill pill--info">Sinal pago</span></div></div>
+              <div><b>Pronto</b><div class="job">Chaveiros, 20 un.<br><span class="pill pill--ok">Pago</span></div></div>
+            </div>
+            <div class="ui">
+              <div class="bar"><b>Custo do vaso</b></div>
+              <div class="ln"><span class="dim">Material, 120 g</span><span>R$ 14,40</span></div>
+              <div class="ln"><span class="dim">Máquina, 5 h</span><span>R$ 9,00</span></div>
+              <div class="ln"><span class="dim">Insumos extras</span><span>R$ 6,60</span></div>
+              <div class="ln total"><b>Total</b><b>R$ 30,00</b></div>
+            </div>
+          </div>
+          <div class="project__body">
+            <h2 class="project__title">Agenda CamadaZer0</h2>
+            <p>Pedidos em quadro Kanban e o custo real de cada peça: material, horas de máquina e insumos. Sinais e pagamentos ficam à vista.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>LocalStorage/API</li></ul>
+            <button class="project__open text-link" type="button" data-case="camada" aria-label="Ver detalhes: Agenda CamadaZer0">Ver detalhes</button>
+          </div>
+        </article>
+        <article class="card project" data-span="7" data-cat="gestao seguranca" data-reveal>
+          <div class="mock mock--photo m-vet">
+            <img src="img/projeto-raio-x-umc.jpg" alt="Tela de cadastro do sistema Raio-X UMC" loading="lazy" decoding="async">
+          </div>
+          <div class="project__body">
+            <h2 class="project__title">Sistema de Gestão de Exames Veterinários (NPT / UMC)</h2>
+            <p>Raios-X e lâminas de microscópio organizados e fáceis de consultar, com acesso protegido em dois fatores e avisos automáticos por e-mail.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Node.js</li><li>Express</li><li>MySQL</li><li>Nodemailer</li></ul>
+            <button class="project__open text-link" type="button" data-case="vet" aria-label="Ver detalhes: Sistema de Gestão de Exames Veterinários (NPT / UMC)">Ver detalhes</button>
+          </div>
+        </article>
+        <article class="card project" data-span="5" data-cat="seguranca" data-reveal>
+          <div class="mock m-auth" role="img" aria-label="Interface ilustrativa: matriz de permissões por nível de usuário">
+            <div class="ui">
+              <div class="bar"><b>Permissões por nível</b></div>
+              <div class="ln dim"><span>Pode</span><span>Admin</span><span>Gestor</span><span>Equipe</span></div>
+              <div class="ln"><span>Ver relatórios</span><i class="on"></i><i class="on"></i><i class="on"></i></div>
+              <div class="ln"><span>Editar dados</span><i class="on"></i><i class="on"></i><i></i></div>
+              <div class="ln"><span>Criar usuários</span><i class="on"></i><i class="on"></i><i></i></div>
+              <div class="ln"><span>Mudar níveis</span><i class="on"></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="project__body">
+            <h2 class="project__title">Trama loja de roupas</h2>
+            <p>descrição</p>
+            <ul class="tags" aria-label="Tecnologias"><li>tecnologias</li><li>tecnologias</li><li>tecnologias</li><li>tecnologias</li></ul>
+            <button class="project__open text-link" type="button" data-case="auth" aria-label="Ver detalhes: Trama loja de roupas">Ver detalhes</button>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush">
+      <div class="wrap">
+        <div class="cta" data-reveal>
+          <h2>Seu sistema pode ser o próximo</h2>
+          <p>Se algum projeto parece com o que você precisa, use como ponto de partida. Se nenhum parece, melhor ainda: fazemos sob medida.</p>
+          <div class="btn-row"><a class="btn btn--main" href="contato.html">Pedir orçamento</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <div>
+        <a class="brand" href="index.html" aria-label="NL Works, página inicial"><img src="img/logo.svg" width="1436" height="1043" alt="">NL Works</a>
+        <p>Software sob medida feito em dupla. Mogi das Cruzes, SP, com atendimento remoto para todo o Brasil.</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="sobre.html">A dupla</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="contato.html" data-wa aria-label="Conversar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.4a8.5 8.5 0 1 1 15.4-4.6Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" stroke-width="2.6"/></svg><span>Conversar no WhatsApp</span></a>
+
+  <div class="curtain" aria-hidden="true">
+    <div class="curtain__a"></div>
+    <div class="curtain__b"><div class="curtain__label"><img src="img/logo.svg" width="1436" height="1043" alt=""><span class="curtain__name">NL Works</span></div></div>
+  </div>
+</body>
+</html>
