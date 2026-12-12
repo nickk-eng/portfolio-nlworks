@@ -22,6 +22,14 @@ const CONFIG = {
 
 /* Conteúdo dos cases exibidos no modal ------------------------------------ */
 const CASES = {
+  trama: {
+    titulo: "E-commerce Streetwear Trama",
+    curto: "E-commerce Streetwear Trama",
+    tipo: "Site ou plataforma web",
+    desafio: "Uma marca de moda streetwear precisa de uma loja virtual rápida e com identidade própria para destacar lançamentos e promoções, controlar estoque por categoria e tamanho, receber pagamentos online com segurança e atualizar banners e produtos sem depender de alterações no código.",
+    solucao: "Desenvolvemos um e-commerce full-stack completo com vitrine organizada por departamentos (Masculino, Feminino, Infantil, Camisetas, Calças, Bermudas, Jaquetas, Calçados, Acessórios e Promoções), carrossel promocional dinâmico, barra de avisos, busca, lista de favoritos, sacola de compras, checkout integrado ao Mercado Pago (Pix, cartão e boleto) e painel administrativo protegido para gestão de catálogo, banners e pedidos.",
+    tech: ["React", "Vite", "Node.js", "Express", "PostgreSQL", "Mercado Pago"]
+  },
   casa: {
     titulo: "Suíte de Gestão Operacional do Restaurante Casa de Madeira",
     curto: "Suíte de Gestão do Restaurante Casa de Madeira",

@@ -27,7 +27,7 @@ Toda a aplicação foi construída com **HTML, CSS e JavaScript puro (Vanilla ES
 ### Páginas
 
 * **Início (`index.html`):** proposta de valor, comparativo interativo entre processos manuais e sistemas sob medida, pilares de entrega (sob medida, segurança/LGPD e agilidade em dupla), projetos em destaque e etapas de desenvolvimento.
-* **Projetos (`projetos.html`):** catálogo completo com filtro dinâmico por categoria (*Todos*, *Gestão & ERP*, *Plataformas Web*, *Segurança & Backend*) e modal detalhado de cada case (com suporte a link direto por âncora, ex.: `projetos.html#aurora`).
+* **Projetos (`projetos.html`):** catálogo completo com filtro dinâmico por categoria (*Todos*, *Gestão & ERP*, *Plataformas Web*, *Segurança & Backend*) e modal detalhado de cada case (com suporte a link direto por âncora, ex.: `projetos.html#trama` ou `projetos.html#aurora`).
 * **A dupla (`sobre.html`):** apresentação técnica de Nicholas Moura e Luiz, comparativo de atendimento direto com os desenvolvedores, linha do tempo dos aprendizados por projeto e stack principal.
 * **Contato (`contato.html`):** formulário inteligente de orçamento com prévia da mensagem em tempo real, envio formatado para **WhatsApp** ou **e-mail**, além de cópia rápida do endereço eletrônico com feedback visual.
 
@@ -37,6 +37,7 @@ Toda a aplicação foi construída com **HTML, CSS e JavaScript puro (Vanilla ES
 
 | Projeto | Categoria | Tecnologias |
 | :--- | :--- | :--- |
+| **E-commerce Streetwear Trama** | Plataformas Web / Gestão | React, Vite, Node.js, Express, PostgreSQL, Mercado Pago |
 | **Suíte de Gestão Operacional — Restaurante Casa de Madeira** | Gestão & ERP | Web Full-Stack, Banco de Dados Relacional |
 | **Aurora Celebrações** | Plataformas Web | HTML5, CSS3, Bootstrap, JavaScript, Node.js |
 | **ConectaSaúde** | Plataformas Web / Segurança | Node.js, Express, PostgreSQL, RBAC / LGPD |
@@ -49,6 +50,7 @@ Toda a aplicação foi construída com **HTML, CSS e JavaScript puro (Vanilla ES
 ## Prévia das Interfaces
 
 <div align="center">
+  <img src="img/projeto-trama.jpg" alt="E-commerce Streetwear Trama" width="48%" />
   <img src="img/projeto-casa-de-madeira.jpg" alt="Sistema Restaurante Casa de Madeira" width="48%" />
   <img src="img/projeto-camadazero.jpg" alt="Sistema Agenda CamadaZer0" width="48%" />
 </div>
