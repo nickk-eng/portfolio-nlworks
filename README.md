@@ -41,20 +41,13 @@ Toda a aplicação foi construída com **HTML, CSS e JavaScript puro (Vanilla ES
 
 | Projeto | Categoria | Tecnologias |
 | :--- | :--- | :--- |
-<<<<<<< HEAD
-=======
 | **E-commerce Streetwear Trama** | Plataformas Web / Gestão | React, Vite, Node.js, Express, PostgreSQL, Mercado Pago |
->>>>>>> develop
-| **Suíte de Gestão Operacional — Restaurante Casa de Madeira** | Gestão & ERP | Web Full-Stack, Banco de Dados Relacional |
+| **Suíte de Gestão Operacional – Restaurante Casa de Madeira** | Gestão & ERP | Web Full-Stack, Banco de Dados Relacional |
 | **Aurora Celebrações** | Plataformas Web | HTML5, CSS3, Bootstrap, JavaScript, Node.js |
 | **ConectaSaúde** | Plataformas Web / Segurança | Node.js, Express, PostgreSQL, RBAC / LGPD |
 | **Agenda CamadaZer0** | Gestão & ERP | JavaScript, HTML5, CSS3, LocalStorage/API |
 | **Sistema de Gestão de Exames Veterinários (NPT / UMC)** | Gestão & Segurança | Node.js, Express, MySQL, Nodemailer, 2FA |
-<<<<<<< HEAD
 | **Módulo Corporativo de Autenticação e Controle de Acesso** | Segurança & Backend | Java Spring Boot, Spring Security, Thymeleaf, MongoDB Atlas |
-=======
->>>>>>> develop
-
 ---
 
 ## Prévia das Interfaces
