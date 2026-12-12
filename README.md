@@ -60,11 +60,9 @@ Toda a aplicação foi construída com **HTML, CSS e JavaScript puro (Vanilla ES
 ## Prévia das Interfaces
 
 <div align="center">
-<<<<<<< HEAD
   <img src="img/projeto-casa-de-madeira.jpg" alt="Sistema Restaurante Casa de Madeira" width="48%" />
   <img src="img/projeto-camadazero.jpg" alt="Sistema Agenda CamadaZer0" width="48%" />
   <img src="img/projeto-trama.jpg" alt="E-commerce Streetwear Trama" width="48%" />
-  <img src="img/projeto-casa-de-madeira.jpg" alt="Sistema Restaurante Casa de Madeira" width="48%" />
 
 </div>
 
